@@ -1,0 +1,6 @@
+{
+  "name": "Bala Surya Prakash Portfolio",
+  "description": "Full-stack personal portfolio for Bala Surya Prakash D, showcase of electronics projects, athletic achievements, and software skills with interactive AI chat assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
